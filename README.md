@@ -1,27 +1,33 @@
-# GreatMaw - Free and Open Source Chess Engine for Dev Noobs
-Uci chess engine written in haxe
+# 🦈 GreatMaw
+**The Chess Engine for Dev Noobs.** GreatMaw is a simple, UCI-compliant chess engine written in **Haxe**. It’s designed to be the perfect "starter kit" for anyone who wants to learn how chess engines communicate with GUIs without getting bogged down in complex boilerplate code.
 
-Current one just picks a random legal move
+Current Version: **v1.0 (Random Mover)**
 
-Made to be as easy as possible to start Making an engine for GUIs.
+---
 
-### Installation
+## 🚀 Getting Started
 
-Install by clicking Code and then click **Download zip.**
-You must have Haxe and hxcpp Haxe lib installed.
+### Prerequisites
+1. Download and install [Haxe](https://haxe.org/download/).
+2. Open your terminal/command prompt and install the C++ connector:
+   ```bash
+   haxelib install hxcpp
+   ```
 
-Once done, navigate to the installed zip and extract the files into a folder
+### Installation & Compiling
+1. Click the green **Code** button and select **Download ZIP.**
+2. Extract the files to a folder on your computer.
+3. Open your terminal in that folder and run:
+   ```bash
+   haxe -main Main -cpp build
+   ```
+4. Once finished, navigate to the new `/build` folder. Your engine is `Main.exe`!
 
-To compile the code into a .exe, go to the folder with the code and run:
-```bash
-  haxe -main Main -cpp build
-```
-After a bit.
-It will create a new build folder inside your folder.
+# 📥 **Using the Engine**
+You can load `Main.exe` into any UCI-compatible Chess GUI, such as:
+* **En Croissant** (Recommended for beginners)
+* **Arena Chess GUI**
+* **BanksiaGUI**
 
-Inside the build folder will be the Main.exe file
-
-You can take the file out rename it (not the extension)
-And do whatever you want with it.
-
-You can connect the exe file to guis like en-croissant.
+# 🧠 **Make it Smarter**
+GreatMaw currently chooses moves at random. Want to make it a Grandmaster? Go into the code and start coding your evaluation functions!
